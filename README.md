@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# neeraj-portfolio
+The Neeraj Portfolio is a modern and interactive personal website designed to showcase my skills, projects, and professional journey. Built using React.js and styled with Tailwind CSS, the portfolio highlights my work in a visually engaging and responsive manner.
+>>>>>>> f1da4aeb0e37cf7d1a442005b8f9f095e93d204b
